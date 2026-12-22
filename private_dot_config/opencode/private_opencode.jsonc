@@ -11,6 +11,18 @@
 					"Authorization": "Bearer {file:~/.config/opencode/github_pat}",
 				},
 			},
+			"browse": {
+			  "type": "local",
+			  "command": [
+			    "/Users/kkga/.local/bin/browse",
+			    "mcp"
+			  ],
+			  "cwd": "/Users/kkga",
+			  "pool": true,
+			  "environment": {
+			    "OPENCODE_BROWSER_RUNTIME": "auto-update"
+			  }
+			},
 		},
 	},
 	"formatter": {
@@ -34,5 +46,11 @@
 			"/tmp/**": "allow",
 			"/private/tmp/**": "allow",
 		},
-	},
+  },
+  "disabled_providers": [
+    "google"
+  ],
+  "plugins": [
+    "opencode-mobile-notifications"
+  ],
 }

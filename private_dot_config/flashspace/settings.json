@@ -43,10 +43,15 @@
   "keepUnassignedAppsOnSwitch" : false,
   "loopWorkspaces" : true,
   "loopWorkspacesOnAllDisplays" : false,
+  "menuBarBoldIcon" : false,
+  "menuBarBoldTitle" : false,
   "menuBarDisplayAliases" : "",
+  "menuBarIconSpacing" : 4,
+  "menuBarMinWidth" : 20,
   "menuBarTitleScriptPath" : "",
   "menuBarTitleTemplate" : "$WORKSPACE",
   "menuBarTitleUseScript" : false,
+  "menuBarUseMonospaceFont" : false,
   "pipApps" : [
 
   ],
@@ -58,6 +63,7 @@
   "runScriptOnProfileChange" : "sketchybar --reload",
   "runScriptOnWorkspaceChange" : "sketchybar --trigger flashspace_workspace_change WORKSPACE=\"$WORKSPACE\" DISPLAY=\"$DISPLAY\"",
   "showFloatingNotifications" : true,
+  "showMenuBar" : true,
   "showMenuBarIcon" : false,
   "showMenuBarTitle" : true,
   "showRecentWorkspaceWhenActivatedTwice" : false,

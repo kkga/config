@@ -6,6 +6,16 @@ os:
 
 promptToReturnFromSubprocess: false # removes "press enter to return to lazygit" popup
 
+git:
+  diffRenderers:
+    - name: delta
+      command: "delta --{{colorScheme}} --paging=never --line-numbers --file-style='bold yellow' --file-decoration-style=none --hunk-header-style=omit --hunk-header-decoration-style=none"
+    - name: delta side-by-side
+      command: "delta --{{colorScheme}} --paging=never --side-by-side --line-numbers --file-style='bold yellow' --file-decoration-style=none --hunk-header-style=omit --hunk-header-decoration-style=none"
+    - name: difftastic
+      type: extDiff
+      command: difft --color=always --background={{colorScheme}} --context={{diffContext}}
+
 gui:
   showBottomLine: false
   showListFooter: false
