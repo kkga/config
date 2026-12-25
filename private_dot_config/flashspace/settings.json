@@ -16,7 +16,7 @@
   "enablePictureInPictureSupport" : true,
   "enableSpaceControl" : false,
   "enableSpaceControlAnimations" : false,
-  "enableSpaceControlTilesAnimations" : true,
+  "enableSpaceControlTilesAnimations" : false,
   "enableSwipeGestures" : false,
   "enableWorkspaceSwitcher" : false,
   "enableWorkspaceTransitions" : false,
@@ -91,7 +91,7 @@
   "workspaceSwitcherCurrentDisplayWorkspaces" : true,
   "workspaceSwitcherShowScreenshots" : true,
   "workspaceSwitcherSortByLastActivation" : false,
-  "workspaceSwitcherVisibleWorkspaces" : 5,
+  "workspaceSwitcherVisibleWorkspaces" : 3,
   "workspaceTransitionDimming" : 0.1,
   "workspaceTransitionDuration" : 0.1
 }

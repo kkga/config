@@ -71,6 +71,11 @@
               "bundleIdentifier" : "com.apple.dt.Devices",
               "iconPath" : "/Applications/Xcode-27.2.0-Beta.2.app/Contents/Applications/DeviceHub.app/Contents/Resources/AppIcon.icns",
               "name" : "Device Hub"
+            },
+            {
+              "bundleIdentifier" : "com.superlogical.rex",
+              "iconPath" : "/Applications/Rex.app/Contents/Resources/App Icon.icns",
+              "name" : "Rex"
             }
           ],
           "assignAppShortcut" : "opt+shift+3",
